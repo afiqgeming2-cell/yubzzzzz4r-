@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>YUBZZZZZ4R STORE - Top Up Terpercaya</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0f172a;color:#fff}
+header{background:linear-gradient(135deg,#22c55e,#16a34a);padding:30px;text-align:center}
+.banner{padding:20px;text-align:center;background:#111827}
+.container{max-width:1000px;margin:auto;padding:20px}
+.card{background:#1e293b;padding:20px;border-radius:15px;margin-bottom:20px}
+.games{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}
+.game,.pay{background:#334155;padding:15px;border-radius:10px;text-align:center}
+input,select,button{width:100%;padding:12px;margin-top:10px;border:none;border-radius:10px}
+button{background:#22c55e;color:#fff;cursor:pointer}
+.payment{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px;margin-top:10px}
+footer{background:#111827;padding:20px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+<h1>YUBZZZZZ4R STORE</h1>
+<p>Tempat Top Up Game Terpercaya dan Aman</p>
+</header>
+
+<div class="banner">
+<h2>⚡ Proses Cepat • Harga Murah • Aman</h2>
+</div>
+
+<div class="container">
+<div class="card">
+<h2>🎮 Game Tersedia</h2>
+<div class="games">
+<div class="game">Free Fire</div>
+<div class="game">Mobile Legends</div>
+<div class="game">PUBG Mobile</div>
+<div class="game">Honor Of Kings</div>
+<div class="game">Roblox</div>
+<div class="game">Valorant</div>
+<div class="game">Genshin Impact</div>
+<div class="game">Blood Strike</div>
+</div>
+</div>
+
+<div class="card">
+<h2>💎 Form Top Up</h2>
+<select id="game">
+<option>Free Fire</option>
+<option>Mobile Legends</option>
+<option>PUBG Mobile</option>
+<option>Honor Of Kings</option>
+<option>Roblox</option>
+</select>
+
+<input id="idgame" placeholder="Masukkan ID Game">
+
+<select id="paket">
+<option>10 DM - Rp5.000</option>
+<option>20 DM - Rp10.000</option>
+<option>50 DM - Rp15.000</option>
+<option>100 DM - Rp20.000</option>
+<option>250 DM - Rp50.000</option>
+<option>500 DM - Rp95.000</option>
+</select>
+
+<h3 style="margin-top:15px">💳 Metode Pembayaran</h3>
+<div class="payment">
+<div class="pay">QRIS</div>
+<div class="pay">DANA</div>
+<div class="pay">OVO</div>
+<div class="pay">GoPay</div>
+<div class="pay">ShopeePay</div>
+</div>
+
+<button onclick="orderNow()">Pesan Sekarang</button>
+</div>
+</div>
+
+<footer>
+<p>Instagram: @b4r.boyss</p>
+<p>WhatsApp: 082343669708</p>
+</footer>
+
+<script>
+function orderNow(){
+const game=document.getElementById('game').value;
+const id=document.getElementById('idgame').value;
+const paket=document.getElementById('paket').value;
+if(!id){alert('Masukkan ID Game');return;}
+const text=`Halo Admin YUBZZZZZ4R STORE\nGame: ${game}\nID: ${id}\nPaket: ${paket}`;
+window.open('https://wa.me/6282343669708?text='+encodeURIComponent(text),'_blank');
+}
+</script>
+</body>
+</html>
